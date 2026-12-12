@@ -73,11 +73,10 @@ h1 {
 }
 
 h1 img {
-  width: min(8.75rem, 42vw);
+  width: min(16rem, 72vw);
   height: auto;
   aspect-ratio: 1;
-  object-fit: cover;
-  border-radius: 50%;
+  object-fit: contain;
 }
 
 p {
